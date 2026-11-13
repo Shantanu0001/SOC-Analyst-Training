@@ -25,3 +25,10 @@ Documented full SOC investigations in TheHive.
 **Attacks covered:** T1110.001 · T1003.001 · T1059.001
 
 [→ View Project](projects/01_attack_detection_lab/README.md)
+
+
+---
+
+Note: This entire lab is currently undergoing redesign and continuous updates. Projects, configurations, detections, and documentation are being improved as development progresses.
+
+Stay tuned — more updates coming soon!
